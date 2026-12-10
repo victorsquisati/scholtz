@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Clínica Scholtz · A página nova, apresentada pela Squisati Design</title>
+<meta name="description" content="Apresentação da página feita pela Squisati Design para a Clínica Scholtz, em Umuarama.">
+<meta name="theme-color" content="#1B1820">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Schibsted+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--fundo:#1B1820;--fundo2:#2A2531;--claro:#FBF4F8;--mut:#CFC8D4;--champ:#E7A9C8;--verde:#2A62C4;--verde2:#1E4FA3;--linha:rgba(231,169,200,.26);--e:cubic-bezier(.65,0,.2,1)}
+*{box-sizing:border-box;margin:0}
+html{background:var(--fundo)}
+body{font-family:"Schibsted Grotesk",system-ui,sans-serif;color:var(--claro);background:var(--fundo);line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2{font-family:"Bricolage Grotesque",sans-serif;font-weight:700;line-height:1.06;letter-spacing:-.02em;text-wrap:balance}
+p{text-wrap:pretty}
+b.c{color:var(--champ);font-weight:700}
+
+.historia{position:relative;height:calc(var(--n,13)*100vh);height:calc(var(--n,13)*100svh)}
+.palco{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);align-items:center;gap:5vw;padding:0 6vw}
+.palco::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 70% at 72% 50%,rgba(217,154,187,.16),transparent 70%);pointer-events:none}
+
+/* cabeçalho e contador */
+.marca{position:absolute;top:28px;left:6vw;z-index:5;font-family:"Bricolage Grotesque",sans-serif;font-weight:500;letter-spacing:.2em;font-size:20px;line-height:1.1}
+.marca small{display:block;font-family:"Schibsted Grotesk",sans-serif;font-size:11px;font-weight:700;letter-spacing:.06em;color:var(--champ);margin-top:3px}
+.conta{position:absolute;bottom:28px;left:6vw;z-index:5;font-size:14px;font-weight:600;letter-spacing:.12em;color:var(--mut);font-variant-numeric:tabular-nums}
+.trilho{position:absolute;left:0;bottom:0;height:3px;width:100%;background:rgba(255,255,255,.08);z-index:5}
+.trilho i{display:block;height:100%;width:100%;background:var(--verde);transform-origin:left;transform:scaleX(0);transition:transform .6s var(--e)}
+.role{position:absolute;bottom:26px;right:6vw;z-index:5;font-size:14px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--champ);display:flex;gap:10px;align-items:center;transition:opacity .5s}
+.role::after{content:"";width:1px;height:34px;background:var(--champ);animation:desce 1.8s var(--e) infinite;transform-origin:top}
+@keyframes desce{0%{transform:scaleY(0)}55%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
+.palco:not([data-i="0"]) .role{opacity:0}
+
+/* legendas ao lado do aparelho */
+.legs{position:relative;height:60vh;z-index:3}
+.leg{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;opacity:0;transform:translateY(26px);transition:opacity .55s var(--e),transform .8s var(--e);pointer-events:none}
+.leg.on{opacity:1;transform:none;transition-delay:.18s;pointer-events:auto}
+.leg .k{font-size:14px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--champ);margin-bottom:18px}
+.leg h2{font-size:clamp(34px,3.6vw,56px)}
+.leg p{margin-top:20px;font-size:clamp(18px,1.35vw,21px);color:var(--mut);max-width:34ch}
+
+/* painéis de tela cheia (capa, listas, fim) */
+.painel{position:absolute;inset:0;z-index:4;display:flex;flex-direction:column;justify-content:center;padding:0 6vw;opacity:0;transform:translateY(26px);transition:opacity .55s var(--e),transform .8s var(--e);pointer-events:none}
+.painel.on{opacity:1;transform:none;transition-delay:.25s;pointer-events:auto}
+.painel .k{font-size:14px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--champ);margin-bottom:22px}
+.painel h1{font-size:clamp(44px,6.2vw,104px);max-width:14ch}
+.painel h2{font-size:clamp(38px,4.6vw,76px);max-width:18ch}
+.painel>p{margin-top:26px;font-size:clamp(18px,1.5vw,23px);color:var(--mut);max-width:46ch}
+.lista{list-style:none;padding:0;margin-top:38px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 5vw;max-width:1080px}
+.lista li{padding:20px 0;border-top:1px solid var(--linha);font-size:clamp(18px,1.4vw,22px);display:flex;gap:16px;align-items:baseline}
+.lista li span{font-family:"Bricolage Grotesque",sans-serif;color:var(--champ);font-size:1.1em;min-width:1.6em}
+.lista li small{display:block;font-size:.82em;color:var(--mut);margin-top:2px}
+.fim{align-items:flex-start}
+.fim h2{font-size:clamp(64px,10vw,170px)}
+.painel>p.assina{margin-top:54px;font-family:"Bricolage Grotesque",sans-serif;font-size:clamp(22px,2vw,30px);color:var(--champ)}
+
+/* o aparelho que se transforma */
+.cena{position:relative;z-index:2;display:grid;place-items:center;height:100%;transition:opacity .6s var(--e),transform 1s var(--e)}
+.palco[data-modo="painel"] .cena{opacity:0;transform:scale(.92) translateY(30px)}
+.palco[data-modo="fundo"] .cena{opacity:.16;transform:scale(.96)}
+.ap{position:relative;background:#0d0c0b;border:10px solid #141211;border-radius:18px;overflow:hidden;box-shadow:0 60px 90px -50px rgba(0,0,0,.85),0 0 0 1px rgba(231,169,200,.22);transition:width 1s var(--e),height 1s var(--e),border-radius 1s var(--e),border-width 1s var(--e)}
+.ap img{position:absolute;top:0;left:0;width:100%;height:auto;display:block;transition:transform 1.25s var(--e),opacity .5s var(--e);will-change:transform}
+.ap img.cel{opacity:0}
+.palco[data-ap="cel"] .ap{border-radius:42px;border-width:9px}
+.palco[data-ap="cel"] .ap img.desk{opacity:0}
+.palco[data-ap="cel"] .ap img.cel{opacity:1;transition-delay:.35s}
+.base{width:118%;height:14px;margin-top:0;background:linear-gradient(#3b3733,#1a1817);border-radius:0 0 14px 14px;transition:opacity .5s var(--e),transform .8s var(--e)}
+.palco[data-ap="cel"] .base{opacity:0;transform:scaleX(.3)}
+.grupo{display:flex;flex-direction:column;align-items:center}
+.barra{position:absolute;left:5%;right:5%;bottom:3%;z-index:3;background:var(--verde);color:#fff;font-weight:700;font-size:clamp(11px,1.5vh,15px);text-align:center;padding:1.5vh 8px;border-radius:12px;box-shadow:0 14px 24px -12px rgba(0,0,0,.6);opacity:0;transform:translateY(120%);transition:opacity .5s var(--e),transform .7s var(--e)}
+.palco[data-barra="1"] .barra{opacity:1;transform:none;transition-delay:.5s}
+
+@media (max-width:820px){
+ .palco{grid-template-columns:1fr;grid-template-rows:auto 1fr;gap:0;padding:74px 22px 54px;align-items:start}
+ .cena{order:1;height:auto;padding-top:6px}
+ .legs{order:2;height:auto;min-height:0;align-self:stretch}
+ .leg{justify-content:flex-start;padding-top:26px}
+ .leg .k{margin-bottom:10px;font-size:12px}
+ .leg h2{font-size:30px}.leg p{margin-top:12px;font-size:17px}
+ .marca{left:22px;top:20px;font-size:18px}.conta{left:22px;bottom:18px;font-size:12px}.role{right:22px;bottom:16px;font-size:12px}
+ .painel{padding:0 22px}
+ .painel h1{font-size:44px}.painel h2{font-size:36px}.painel>p{font-size:17px;margin-top:18px}
+ .lista{grid-template-columns:1fr;margin-top:22px}.lista li{padding:13px 0;font-size:17px}
+ .fim h2{font-size:72px}.painel>p.assina{margin-top:34px;font-size:22px}
+ .ap{border-width:7px}.barra{font-size:10px;padding:8px 4px;white-space:nowrap;border-radius:9px}
+}
+</style>
+</head>
+<body>
+<main>
+<section class="historia" aria-label="A página nova da Clínica Scholtz">
+ <div class="palco" data-i="0" data-modo="painel" data-ap="note" data-barra="0">
+  <div class="marca">SCHOLTZ<small>Estética avançada e harmonização facial</small></div>
+
+  <!-- painéis de tela cheia -->
+  <div class="painel on" data-p="0">
+   <p class="k">Squisati Design · prévia para a Clínica Scholtz</p>
+   <h1>Uma página que organiza a conversa <b class="c">antes do WhatsApp.</b></h1>
+   <p>Feita com o rosa e o azul da Scholtz. A cliente escolhe o que quer cuidar e já chega dizendo o que procura.</p>
+  </div>
+  <div class="painel" data-p="9">
+   <p class="k">Por que agora</p>
+   <h2>Hoje, a bio leva <b class="c">direto ao WhatsApp.</b></h2>
+   <p>Cada interessada começa do zero: qual procedimento, como funciona, quanto custa. Com a página, ela chega sabendo o que quer e a recepção responde menos pergunta repetida.</p>
+  </div>
+  <div class="painel" data-p="10">
+   <p class="k">A entrega</p>
+   <h2>O que está incluído.</h2>
+   <ul class="lista">
+    <li><span>1</span><div>Página pronta<small>No computador e no celular, como você acabou de ver.</small></div></li>
+    <li><span>2</span><div>Fotos e textos da clínica<small>As imagens ilustrativas saem e entram as reais.</small></div></li>
+    <li><span>3</span><div>Mensagem pronta no WhatsApp<small>A cliente marca o que procura e a conversa abre com tudo escrito.</small></div></li>
+    <li><span>4</span><div>Ajustes depois da entrega<small>Trocas de texto, foto e informação.</small></div></li>
+   </ul>
+  </div>
+  <div class="painel" data-p="11">
+   <p class="k">Para publicar</p>
+   <h2>O que eu preciso da clínica.</h2>
+   <ul class="lista">
+    <li><span>1</span><div>O logo em arquivo</div></li>
+    <li><span>2</span><div>Fotos da clínica e da equipe</div></li>
+    <li><span>3</span><div>Os procedimentos que a clínica quer destacar</div></li>
+    <li><span>4</span><div>Nome do responsável técnico</div></li>
+    <li><span>5</span><div>Endereço e horário de atendimento</div></li>
+   </ul>
+  </div>
+  <div class="painel fim" data-p="12">
+   <h2>Obrigado.</h2>
+   <p>Próximo passo: a clínica envia o logo, as fotos e a lista de procedimentos, e eu entrego a página pronta, com tudo da clínica.</p>
+   <p class="assina">Squisati Design</p>
+  </div>
+
+  <!-- legendas ao lado do aparelho -->
+  <div class="legs">
+   <div class="leg" data-l="1"><p class="k">No computador</p><h2>A primeira impressão.</h2><p>O número que a clínica já usa, mais de 100 procedimentos, vira convite: comece pelo que incomoda você.</p></div>
+   <div class="leg" data-l="2"><p class="k">A oferta</p><h2>Os procedimentos, por área.</h2><p>Rosto, pele e corpo. Em vez de 100 opções soltas, a cliente vê os mais procurados e pergunta sobre um deles.</p></div>
+   <div class="leg" data-l="3"><p class="k">O filtro</p><h2>A mensagem já chega pronta.</h2><p>A cliente marca o que procura e o WhatsApp abre com tudo escrito. A recepção sabe o assunto antes de responder.</p></div>
+   <div class="leg" data-l="4"><p class="k">O caminho</p><h2>Primeiro a conversa.</h2><p>Três passos, com a avaliação antes de qualquer procedimento. A cliente entende como funciona antes de ir à clínica.</p></div>
+   <div class="leg" data-l="5"><p class="k">A clínica</p><h2>Mais de 100, num só lugar.</h2><p>O número em destaque e o caminho para o Instagram, onde está o dia a dia da clínica.</p></div>
+   <div class="leg" data-l="6"><p class="k">As dúvidas</p><h2>Antes de agendar.</h2><p>Avaliação, valores e sessões, respondidos sem prometer preço nem resultado.</p></div>
+   <div class="leg" data-l="7"><p class="k">No celular</p><h2>Tudo numa coluna só.</h2><p>É onde quase todas as clientes vão abrir, vindas do Instagram. Letra grande e botão largo.</p></div>
+   <div class="leg" data-l="8"><p class="k">No celular</p><h2>Agendar, sempre à mão.</h2><p>Uma barra fixa acompanha a rolagem e some quando passa por uma foto, para não cobrir o rosto de ninguém.</p></div>
+  </div>
+
+  <div class="cena" aria-hidden="true">
+   <div class="grupo">
+    <div class="ap" id="ap">
+     <img class="desk" src="img/desktop.jpg" alt="" width="1440" height="5118">
+     <img class="cel" src="img/celular.jpg" alt="" width="780" height="14656">
+     <div class="barra">Agendar avaliação</div>
+    </div>
+    <div class="base"></div>
+   </div>
+  </div>
+
+  <div class="conta" id="conta">01 / 13</div>
+  <div class="role">Role para ver</div>
+  <div class="trilho"><i id="trilho"></i></div>
+ </div>
+</section>
+</main>
+
+<script src="js/lenis.min.js"></script>
+<script>
+(() => {
+// cada passo: aparelho (note|cel), modo (painel = só texto; fundo = aparelho apagado), y = ponto da página, barra do WhatsApp
+const DH=5118, DV=900, CH=7328, CV=844;
+const P=[
+ {modo:"painel",ap:"note",y:0},
+ {ap:"note",y:0},
+ {ap:"note",y:900},
+ {ap:"note",y:1730},
+ {ap:"note",y:2330},
+ {ap:"note",y:3070},
+ {ap:"note",y:3690},
+ {ap:"cel",y:0},
+ {ap:"cel",y:1290,barra:1},
+ {modo:"painel",ap:"cel",y:1400},
+ {modo:"painel",ap:"cel",y:1400},
+ {modo:"painel",ap:"cel",y:1400},
+ {modo:"painel",ap:"cel",y:1400}
+];
+const N=P.length, palco=document.querySelector(".palco"), ap=document.getElementById("ap");
+const desk=ap.querySelector(".desk"), cel=ap.querySelector(".cel");
+document.querySelector(".historia").style.setProperty("--n",N);
+let atual=-1;
+
+function tamanho(tipo){
+ const vw=innerWidth, vh=innerHeight, m=vw<=820;
+ if(tipo==="note"){const w=m?Math.min(vw-44,vh*.34*1.6):Math.min(vw*.52,vh*.7*1.6);return [w,w/1.6]}
+ const h=m?vh*.46:vh*.8;return [h*390/844,h];
+}
+function mostra(i){
+ const s=P[i];
+ palco.dataset.i=i; palco.dataset.modo=s.modo||"ap"; palco.dataset.ap=s.ap; palco.dataset.barra=s.barra?1:0;
+ const [w,h]=tamanho(s.ap); ap.style.width=w+"px"; ap.style.height=h+"px";
+ if(s.ap==="note") desk.style.transform="translateY(-"+(Math.min(s.y,DH-DV)/DH*100)+"%)";
+ else cel.style.transform="translateY(-"+(Math.min(s.y,CH-CV)/CH*100)+"%)";
+ document.querySelectorAll(".leg").forEach(e=>e.classList.toggle("on",+e.dataset.l===i));
+ document.querySelectorAll(".painel").forEach(e=>e.classList.toggle("on",+e.dataset.p===i));
+ document.getElementById("conta").textContent=String(i+1).padStart(2,"0")+" / "+N;
+ document.getElementById("trilho").style.transform="scaleX("+(i/(N-1))+")";
+}
+function passo(){
+ const vh=innerHeight, i=Math.max(0,Math.min(N-1,Math.floor((scrollY+vh*.5)/vh)));
+ if(i!==atual){atual=i;mostra(i)}
+}
+addEventListener("scroll",passo,{passive:true});
+addEventListener("resize",()=>mostra(Math.max(0,atual)));
+passo();
+
+// rolagem suave sempre ligada
+let lenis=null;
+if(window.Lenis){
+ lenis=new Lenis({lerp:.08,smoothWheel:true,syncTouch:false});
+ const raf=t=>{lenis.raf(t);requestAnimationFrame(raf)};requestAnimationFrame(raf);
+}
+// setas e espaço avançam um passo
+addEventListener("keydown",e=>{
+ const d={ArrowDown:1,ArrowRight:1,PageDown:1," ":1,ArrowUp:-1,ArrowLeft:-1,PageUp:-1}[e.key];
+ if(!d) return; e.preventDefault();
+ const y=Math.max(0,Math.min(N-1,atual+d))*innerHeight;
+ lenis?lenis.scrollTo(y,{duration:1.1}):scrollTo({top:y,behavior:"smooth"});
+});
+})();
+</script>
+</body>
+</html>
